@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user1\\AppData\\Roaming\\Microsoft\\UserSecrets\\2a864d5a-04b2-4147-9db8-54c7bcdc0ccd\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24B5B9C7-0748-4BF7-A29B-BE0ED34C8417}|CVSite.Api\\CVSite.Api.csproj|c:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsite\\cvsite.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{24B5B9C7-0748-4BF7-A29B-BE0ED34C8417}|CVSite.Api\\CVSite.Api.csproj|solutionrelative:cvsite.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24B5B9C7-0748-4BF7-A29B-BE0ED34C8417}|CVSite.Api\\CVSite.Api.csproj|c:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsite\\cvsite.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24B5B9C7-0748-4BF7-A29B-BE0ED34C8417}|CVSite.Api\\CVSite.Api.csproj|solutionrelative:cvsite.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65AF6C01-70CB-4F7A-83C1-6F8443323102}|GitHubService\\GitHubService.csproj|c:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsite\\githubservice\\services\\portfolioitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65AF6C01-70CB-4F7A-83C1-6F8443323102}|GitHubService\\GitHubService.csproj|solutionrelative:githubservice\\services\\portfolioitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65AF6C01-70CB-4F7A-83C1-6F8443323102}|GitHubService\\GitHubService.csproj|c:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsite\\githubservice\\services\\githubclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65AF6C01-70CB-4F7A-83C1-6F8443323102}|GitHubService\\GitHubService.csproj|solutionrelative:githubservice\\services\\githubclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65AF6C01-70CB-4F7A-83C1-6F8443323102}|GitHubService\\GitHubService.csproj|c:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsite\\githubservice\\options\\githuboptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65AF6C01-70CB-4F7A-83C1-6F8443323102}|GitHubService\\GitHubService.csproj|solutionrelative:githubservice\\options\\githuboptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24B5B9C7-0748-4BF7-A29B-BE0ED34C8417}|CVSite.Api\\CVSite.Api.csproj|c:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsite\\cvsite.api\\cvsite.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{24B5B9C7-0748-4BF7-A29B-BE0ED34C8417}|CVSite.Api\\CVSite.Api.csproj|solutionrelative:cvsite.api\\cvsite.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65AF6C01-70CB-4F7A-83C1-6F8443323102}|GitHubService\\GitHubService.csproj|c:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsite\\githubservice\\services\\portfoliocachedecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65AF6C01-70CB-4F7A-83C1-6F8443323102}|GitHubService\\GitHubService.csproj|solutionrelative:githubservice\\services\\portfoliocachedecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65AF6C01-70CB-4F7A-83C1-6F8443323102}|GitHubService\\GitHubService.csproj|c:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsite\\githubservice\\services\\portfolioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65AF6C01-70CB-4F7A-83C1-6F8443323102}|GitHubService\\GitHubService.csproj|solutionrelative:githubservice\\services\\portfolioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24B5B9C7-0748-4BF7-A29B-BE0ED34C8417}|CVSite.Api\\CVSite.Api.csproj|c:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsite\\cvsite.api\\controllers\\portfoliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24B5B9C7-0748-4BF7-A29B-BE0ED34C8417}|CVSite.Api\\CVSite.Api.csproj|solutionrelative:cvsite.api\\controllers\\portfoliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65AF6C01-70CB-4F7A-83C1-6F8443323102}|GitHubService\\GitHubService.csproj|c:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\cvsite\\githubservice\\services\\iportfolioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65AF6C01-70CB-4F7A-83C1-6F8443323102}|GitHubService\\GitHubService.csproj|solutionrelative:githubservice\\services\\iportfolioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\CVSite.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CVSite.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\CVSite.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CVSite.Api\\Properties\\launchSettings.json",
+              "ViewState": "AQIAABEAAAAAAAAAAAAowCoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T16:39:57.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GitHubClientService.cs",
+              "DocumentMoniker": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\GitHubService\\Services\\GitHubClientService.cs",
+              "RelativeDocumentMoniker": "GitHubService\\Services\\GitHubClientService.cs",
+              "ToolTip": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\GitHubService\\Services\\GitHubClientService.cs",
+              "RelativeToolTip": "GitHubService\\Services\\GitHubClientService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T20:37:59.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GitHubOptions.cs",
+              "DocumentMoniker": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\GitHubService\\Options\\GitHubOptions.cs",
+              "RelativeDocumentMoniker": "GitHubService\\Options\\GitHubOptions.cs",
+              "ToolTip": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\GitHubService\\Options\\GitHubOptions.cs",
+              "RelativeToolTip": "GitHubService\\Options\\GitHubOptions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T20:36:26.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PortfolioController.cs",
+              "DocumentMoniker": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\CVSite.Api\\Controllers\\PortfolioController.cs",
+              "RelativeDocumentMoniker": "CVSite.Api\\Controllers\\PortfolioController.cs",
+              "ToolTip": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\CVSite.Api\\Controllers\\PortfolioController.cs",
+              "RelativeToolTip": "CVSite.Api\\Controllers\\PortfolioController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T20:43:43.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\user1\\AppData\\Roaming\\Microsoft\\UserSecrets\\2a864d5a-04b2-4147-9db8-54c7bcdc0ccd\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\user1\\AppData\\Roaming\\Microsoft\\UserSecrets\\2a864d5a-04b2-4147-9db8-54c7bcdc0ccd\\secrets.json",
+              "ToolTip": "C:\\Users\\user1\\AppData\\Roaming\\Microsoft\\UserSecrets\\2a864d5a-04b2-4147-9db8-54c7bcdc0ccd\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\Users\\user1\\AppData\\Roaming\\Microsoft\\UserSecrets\\2a864d5a-04b2-4147-9db8-54c7bcdc0ccd\\secrets.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T18:01:34.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\CVSite.Api\\Program.cs",
+              "RelativeDocumentMoniker": "CVSite.Api\\Program.cs",
+              "ToolTip": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\CVSite.Api\\Program.cs",
+              "RelativeToolTip": "CVSite.Api\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T20:40:03.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PortfolioItemDto.cs",
+              "DocumentMoniker": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\GitHubService\\Services\\PortfolioItemDto.cs",
+              "RelativeDocumentMoniker": "GitHubService\\Services\\PortfolioItemDto.cs",
+              "ToolTip": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\GitHubService\\Services\\PortfolioItemDto.cs",
+              "RelativeToolTip": "GitHubService\\Services\\PortfolioItemDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:52:18.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IPortfolioService.cs",
+              "DocumentMoniker": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\GitHubService\\Services\\IPortfolioService.cs",
+              "RelativeDocumentMoniker": "GitHubService\\Services\\IPortfolioService.cs",
+              "ToolTip": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\GitHubService\\Services\\IPortfolioService.cs",
+              "RelativeToolTip": "GitHubService\\Services\\IPortfolioService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T20:51:48.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PortfolioService.cs",
+              "DocumentMoniker": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\GitHubService\\Services\\PortfolioService.cs",
+              "RelativeDocumentMoniker": "GitHubService\\Services\\PortfolioService.cs",
+              "ToolTip": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\GitHubService\\Services\\PortfolioService.cs",
+              "RelativeToolTip": "GitHubService\\Services\\PortfolioService.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAQwEcAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T20:39:35.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PortfolioCacheDecorator.cs",
+              "DocumentMoniker": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\GitHubService\\Services\\PortfolioCacheDecorator.cs",
+              "RelativeDocumentMoniker": "GitHubService\\Services\\PortfolioCacheDecorator.cs",
+              "ToolTip": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\GitHubService\\Services\\PortfolioCacheDecorator.cs",
+              "RelativeToolTip": "GitHubService\\Services\\PortfolioCacheDecorator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T20:54:32.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CVSite.Api.csproj",
+              "DocumentMoniker": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\CVSite.Api\\CVSite.Api.csproj",
+              "RelativeDocumentMoniker": "CVSite.Api\\CVSite.Api.csproj",
+              "ToolTip": "C:\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\CVSite\\CVSite.Api\\CVSite.Api.csproj",
+              "RelativeToolTip": "CVSite.Api\\CVSite.Api.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-08T20:40:35.059Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
